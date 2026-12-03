@@ -26,7 +26,7 @@ instructor can watch in real time.
   cases, answer tolerance-checked electronics questions, ask a Socratic AI mentor for
   hints, and earn XP, levels, streaks and badges.
 - **Teachers** author problems, assign them to classes, schedule exams, and invigilate
-  live — violations stream in as they happen with a per-student integrity score, and a
+  live, violations stream in as they happen with a per-student integrity score, and a
   proctor can remove a student from an exam or readmit one.
 - **Admins** manage accounts, bulk-import a cohort from CSV, and watch system health.
 
@@ -50,10 +50,10 @@ instructor can watch in real time.
 ## Prerequisites
 
 - **Node 20+** and **pnpm 9+** (`npm i -g pnpm`)
-- **Python 3** and **Node** on `PATH` — needed to execute student submissions
-- **g++** and **JDK 17** — optional locally, included in the Docker image
+- **Python 3** and **Node** on `PATH` : needed to execute student submissions
+- **g++** and **JDK 17**: optional locally, included in the Docker image
 - **Ollama** — optional; the AI mentor degrades to a clear message without it
-- **Docker + Compose** — for deployment only
+- **Docker + Compose** : for deployment only
 
 ---
 
@@ -199,7 +199,7 @@ code-length limit.
 ### Proctoring rules
 
 **The clipboard is scoped to the exam, not disabled.** Copying inside the paper is free
-and never logged — lifting a test case out of the problem brief into the editor is normal
+and never logged. Lifting a test case out of the problem brief into the editor is normal
 work. Every in-exam copy registers its text as pasteable; a paste whose contents were not
 copied inside the exam is cancelled and recorded as a `PASTE` violation. The comparison
 lives entirely in the browser (`useProctoring.ts`), holds the last 25 copies, and nothing
@@ -213,7 +213,7 @@ student cannot restart, submit, or record further violations.
 
 A proctor can do the same deliberately from the live board with a stated reason, and can
 readmit anyone they removed. Readmission reopens the attempt against its **original**
-deadline — no extra time — and re-bases the threshold via `violationBaseline`, so past
+deadline, with no extra time, and re-bases the threshold via `violationBaseline`, so past
 violations stay on record but stop counting towards another removal. Both actions are
 written onto the attempt's timeline as `MANUAL` entries.
 
@@ -294,7 +294,7 @@ pnpm db:push && pnpm db:seed
 
 Both migration sets are committed and production runs `db:postgres:deploy`, so a
 schema change also needs a migration in each. The generators only ever write the
-`0_init` baseline — they diff `--from-empty` and skip a directory that already
+`0_init` baseline, they diff `--from-empty` and skip a directory that already
 exists — so an **incremental** migration is produced by diffing the previous schema
 against the new one:
 
