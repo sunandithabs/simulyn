@@ -6,7 +6,7 @@
 
 Real compilers · tolerance-checked circuits · live-proctored exams
 
-![Simulyn home page](docs/img/home.png)
+
 
 ![NestJS](https://img.shields.io/badge/NestJS-11-E0234E?logo=nestjs&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs&logoColor=white)
@@ -15,6 +15,8 @@ Real compilers · tolerance-checked circuits · live-proctored exams
 ![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)
 
 [Quick start](#quick-start) · [Stack](#tech-stack) · [Config](#environment-variables) · [Deploy](#deployment) · [Contribute](#contributing)
+
+![Simulyn home page](docs/img/home.png)
 
 </div>
 
