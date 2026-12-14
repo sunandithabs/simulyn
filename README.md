@@ -1,16 +1,12 @@
 <div align="center">
 
-![Simulyn home page](docs/img/home.png)
-
-
-![Simulyn home page](docs/img/home.png)
-
-
 # SIMULYN
 
 **Virtual engineering labs for programming and electronics education.**
 
 Real compilers · tolerance-checked circuits · live-proctored exams
+
+![Simulyn home page](docs/img/home.png)
 
 ![NestJS](https://img.shields.io/badge/NestJS-11-E0234E?logo=nestjs&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs&logoColor=white)
