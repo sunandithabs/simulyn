@@ -1,5 +1,11 @@
 <div align="center">
 
+![Simulyn home page](docs/img/home.png)
+
+
+![Simulyn home page](docs/img/home.png)
+
+
 # SIMULYN
 
 **Virtual engineering labs for programming and electronics education.**
